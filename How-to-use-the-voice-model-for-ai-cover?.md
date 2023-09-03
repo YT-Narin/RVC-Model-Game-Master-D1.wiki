@@ -1,4 +1,3 @@
-# How to use the voice model?
 In this wiki I will teach you how to use this voice model and make cover ai.  
 All step-by-step steps will be described below.  
 
